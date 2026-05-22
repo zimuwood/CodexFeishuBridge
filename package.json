@@ -1,0 +1,26 @@
+{
+  "name": "codex-feishu-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "feishu": "./src/feishu-cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "feishu": "node src/feishu-cli.js",
+    "weather-push": "node src/weather-push.js",
+    "weather-scheduler": "node src/weather-scheduler-runner.js",
+    "ai-hotspots-push": "node src/ai-hotspots-push.js",
+    "ai-hotspots-scheduler": "node src/ai-hotspots-scheduler-runner.js",
+    "check": "node --check src/index.js && node --check src/feishu-cli.js && node --check src/task-status-store.js && node --check src/weather-push.js && node --check src/weather-scheduler.js && node --check src/weather-scheduler-runner.js && node --check src/ai-hotspots-push.js && node --check src/ai-hotspots-scheduler.js && node --check src/ai-hotspots-scheduler-runner.js"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.42.0",
+    "cross-spawn": "^7.0.6",
+    "dotenv": "^16.4.7"
+  },
+  "overrides": {
+    "axios": "^1.16.1"
+  }
+}
